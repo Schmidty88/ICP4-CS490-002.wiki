@@ -15,3 +15,7 @@ In this code my HTML is rather small as all the real work is being done JavaScri
 ![js](https://github.com/Schmidty88/ICP4-CS490-002/blob/master/Documentation/jspt2.PNG)
 
 ![Code 2](https://github.com/Schmidty88/ICP4-CS490-002/blob/master/Documentation/ICP4002output.PNG)
+
+Below I have attached a video briefly going over the code.
+
+[https://youtu.be/IR9dU4EP69M](https://youtu.be/IR9dU4EP69M)
